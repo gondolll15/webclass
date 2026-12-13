@@ -31,7 +31,7 @@ const members = [
   { name: "Rojer Natanail Sembiring", photo: "img/rojer.jpeg", instagram: "https://www.instagram.com/rojersembiring_01?jplx=MWo1eGdxenJjNWhpaw==" },
   { name: "Serly Lestari br Nasution", photo: "img/serly.jpeg", instagram: "https://www.instagram.com/serlyy_nst?evlk=MWljdTUyYWFkczRsNQ==" },
   { name: "Sessy Aurelya Sinaga", photo: "img/sessy.jpeg", instagram: "https://www.instagram.com/sessyaurelya_?bqrl=OWN1d3Rxend4aXNs" },
-  { name: "Steven Immanuel Hutabarat", photo: "img/Steven.jpeg", instagram: "https://www.instagram.com/stevenhtbb?dmpr=MXZmbTJ6ZjV6eXZhMg==" },
+  { name: "Steven Immanuel Hutabarat", photo: "img/steven.jpeg", instagram: "https://www.instagram.com/stevenhtbb?dmpr=MXZmbTJ6ZjV6eXZhMg==" },
   { name: "Yogi Pratama", photo: "img/yogi.jpeg", instagram: "https://www.instagram.com/pratamayogiii7?avpt=MjBqbHphdjBsZW00" },
   { name: "Zamani Ramadhan Ginting", photo: "img/zamani.jpeg", instagram: "https://www.instagram.com/z4m4n1i?avpt=eGwzOWNzcXE4dXlj" }
 ];
