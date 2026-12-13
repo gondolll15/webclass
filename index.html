@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080f20">
+
+  <title>official website IX-8</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- LOADING -->
+  <div class="loader" id="loader">
+    <img src="images/kelas.png" alt="Logo kelas" class="loader-logo">
+    <p>98 Welllz</p>
+    <div class="loader-line"><span></span></div>
+    <small></small>
+  </div>
+
+  <!-- PARTICLES -->
+  <canvas id="particles"></canvas>
+
+  <!-- NAVBAR -->
+  <header class="topbar">
+    <a class="brand" href="#home">
+      <img src="images/kelas.png" alt="Logo kelas" class="brand-icon">
+      <span>98 Welllz</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav id="nav">
+      <a class="nav-link active" href="#home">Home</a>
+      <a class="nav-link" href="#information">About</a>
+      <a class="nav-link" href="#gallery">Gallery</a>
+      <a class="nav-link" href="#members">Members</a>
+      <a class="nav-link" href="#music">Music</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HOME -->
+    <section class="hero" id="home">
+      <img
+        src="images/kelas.jpeg"
+        alt="Kenangan bersama teman-teman"
+        class="hero-image"
+      >
+
+      <div class="hero-shade"></div>
+
+      <div class="hero-content">
+        
+          <i></i>
+        </span>
+
+        <p class="hero-kicker"></p>
+
+        <h1>
+          WELCOME TO<br>
+          <em>CLASS IX 8</em>
+        </h1>
+
+        <p class="hero-copy">
+          Banyak cerita, banyak tawa, dan kenangan
+          yang akan selalu menjadi bagian dari perjalanan kita
+        </p>
+
+        <a class="button primary" href="#gallery">
+          Explore memories <span></span>
+        </a>
+      </div>
+
+      <div class="hero-bottom">
+        <span>IX-8 ANGKATAN 2023/2024</span>
+        <span>SCROLL TO EXPLORE</span>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section intro" id="information">
+      <div class="section-heading centered">
+        <span class="eyebrow"></span>
+
+        <h2>
+          TENTANG IX 8<br>
+          <em></em>
+        </h2>
+
+        <p>
+          IX 8 adalah rumah bagi calon pemuda sukses dimasa depan. Disini, kami belajar, berbagi pengalaman
+          dan berproses bersama untuk mencapai sesuatu yang kita impikan masing masing
+        </p>
+      </div>
+
+      <div class="class-photo">
+        <img src="images/kelass.jpeg" alt="Foto kenangan kelas">
+
+        <div class="class-photo-shade"></div>
+
+        <div class="class-statistics">
+          <div class="stat-item">
+            <strong>32</strong>
+            <span>STUDENTS</span>
+          </div>
+
+          <div class="stat-item">
+            <strong>11</strong>
+            <span>BOYS</span>
+          </div>
+
+          <div class="stat-item">
+            <strong>21</strong>
+            <span>GIRLS</span>
+          </div>
+        </div>
+      </div>
+
+      <p class="about-caption">
+        3 year is already over, maybe in another lifetime
+        we'll be classmates again. "Tuk sementara sampai berjumpa, Bersama sama bercanda lagi"
+      </p>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section gallery" id="gallery">
+      <div class="section-heading centered">
+        <span class="eyebrow"></span>
+
+        <h2>
+          GALLERY<em></em>
+        </h2>
+
+        <p>
+          Saksikan momen spesial dan kegiatan kami disini, Setiap foto mempunyai cerita tentang
+              kebersamaan dan semangat kelas kami
+        </p>
+      </div>
+
+      <div class="slider">
+        <div class="slides">
+
+          <figure class="slide active">
+            <img src="images/1.jpeg" alt="Kenangan kelas 1" loading="lazy">
+            <figcaption><span>01</span></figcaption>
+          </figure>
+
+          <figure class="slide">
+            <img src="images/2.jpeg" alt="Kenangan kelas 2" loading="lazy">
+            <figcaption><span>02</span></figcaption>
+          </figure>
+
+          <figure class="slide">
+            <img src="images/3.jpeg" alt="Kenangan kelas 3" loading="lazy">
+            <figcaption><span>03</span></figcaption>
+          </figure>
+
+          <figure class="slide">
+            <img src="images/4.jpeg" alt="Kenangan kelas 4" loading="lazy">
+            <figcaption><span>04</span></figcaption>
+          </figure>
+
+          <figure class="slide">
+            <img src="images/5.jpeg" alt="Kenangan kelas 5" loading="lazy">
+            <figcaption><span>05</span></figcaption>
+          </figure>
+
+          <figure class="slide">
+            <img src="images/6.jpeg" alt="Kenangan kelas 6" loading="lazy">
+            <figcaption><span>06</span></figcaption>
+          </figure>
+
+          <figure class="slide">
+            <img src="images/7.jpeg" alt="Kenangan kelas 7" loading="lazy">
+            <figcaption><span>07</span></figcaption>
+          </figure>
+
+          <figure class="slide">
+            <img src="images/8.jpeg" alt="Kenangan kelas 8" loading="lazy">
+            <figcaption><span>08</span></figcaption>
+          </figure>
+
+          <figure class="slide">
+            <img src="images/9.jpeg" alt="Kenangan kelas 9" loading="lazy">
+            <figcaption><span>09</span></figcaption>
+          </figure>
+
+          <figure class="slide">
+            <img src="images/10.jpeg" alt="Kenangan kelas 10" loading="lazy">
+            <figcaption><span>10</span></figcaption>
+          </figure>
+
+          <figure class="slide">
+            <img src="images/11.jpeg" alt="Kenangan kelas 11" loading="lazy">
+            <figcaption><span>11</span></figcaption>
+          </figure>
+
+          <figure class="slide">
+            <img src="images/12.jpeg" alt="Kenangan kelas 12" loading="lazy">
+            <figcaption><span>12</span></figcaption>
+          </figure>
+
+          <figure class="slide">
+            <img src="images/13.jpeg" alt="Kenangan kelas 13" loading="lazy">
+            <figcaption><span>13</span></figcaption>
+          </figure>
+
+          <figure class="slide">
+            <img src="images/14.jpeg" alt="Kenangan kelas 14" loading="lazy">
+            <figcaption><span>14</span></figcaption>
+          </figure>
+
+          <figure class="slide">
+            <img src="images/15.jpeg" alt="Kenangan kelas 15" loading="lazy">
+            <figcaption><span>15</span></figcaption>
+          </figure>
+
+          <figure class="slide">
+            <img src="images/16.jpeg" alt="Kenangan kelas 16" loading="lazy">
+            <figcaption><span>16</span></figcaption>
+          </figure>
+
+          <figure class="slide">
+            <img src="images/17.jpeg" alt="Kenangan kelas 17" loading="lazy">
+            <figcaption><span>17</span></figcaption>
+          </figure>
+
+          <figure class="slide">
+            <img src="images/18.jpeg" alt="Kenangan kelas 18" loading="lazy">
+            <figcaption><span>18</span></figcaption>
+          </figure>
+
+          <figure class="slide">
+            <img src="images/19.jpeg" alt="Kenangan kelas 19" loading="lazy">
+            <figcaption><span>19</span></figcaption>
+          </figure>
+
+          <figure class="slide">
+            <img src="images/20.jpeg" alt="Kenangan kelas 20" loading="lazy">
+            <figcaption><span>20</span></figcaption>
+          </figure>
+
+        </div>
+
+        <div class="slider-controls">
+          <button id="prevSlide" aria-label="Foto sebelumnya">←</button>
+          <div class="dots" id="slideDots"></div>
+          <button id="nextSlide" aria-label="Foto selanjutnya">→</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- MEMBERS -->
+    <section class="section members" id="members">
+      <div class="section-heading">
+        <span class="eyebrow"></span>
+
+        <h2>
+          ANGGOTA <em>KELAS</em>
+        </h2>
+
+        <p>
+          Temukan daftar lengkap anggota kelas kami disini,
+          Klik kartu untuk melihat akun Instagram
+          teman-teman yang menjadi bagian dari cerita ini
+        </p>
+      </div>
+
+      <div class="member-grid" id="memberGrid"></div>
+    </section>
+
+    <!-- MUSIC -->
+    <section class="section music-section" id="music">
+      <div class="section-heading centered">
+        <span class="eyebrow"></span>
+
+        <h2>
+          A song for <em>memories</em>
+        </h2>
+
+        <p>
+          Putar lagu untuk mendengarkan
+        </p>
+      </div>
+
+      <div class="music-player">
+        <div class="music-cover">
+          <img src="images/abadi.jpeg" id="albumCover" alt="Album cover">
+        </div>
+
+        <div class="music-details">
+          <span class="mini-label">NOW PLAYING</span>
+          <h3>Ini Abadi</h3>
+          <p>Perunggu</p>
+
+          <div class="music-controls">
+            <button class="play-button" id="playButton" aria-label="Putar musik">
+              <span id="playIcon">▶</span>
+            </button>
+
+            <div class="progress-area">
+              <input
+                type="range"
+                id="progressBar"
+                min="0"
+                max="100"
+                value="0"
+                step="0.1"
+                aria-label="Posisi lagu"
+              >
+
+              <div class="time-display">
+                <span id="currentTime">0:00</span>
+                <span id="duration">0:00</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="volume-area">
+            <span>VOL</span>
+            <input
+              type="range"
+              id="volumeBar"
+              min="0"
+              max="1"
+              value="0.8"
+              step="0.01"
+              aria-label="Volume"
+            >
+          </div>
+        </div>
+      </div>
+
+      <audio id="audioPlayer" preload="metadata">
+        <source src="abadi.mp3" type="audio/mpeg">
+        Browser kamu tidak mendukung pemutar audio
+      </audio>
+    </section>
+
+    <!-- CLOSING -->
+    <section class="closing section">
+      <span class="eyebrow">UNTIL WE MEET AGAIN</span>
+
+      <h2>
+        Begitupun Juga Kita Manusia<br>
+        <em>Ada Pisah Dan Pertemuan</em>
+      </h2>
+
+      <a class="button primary" href="#home">
+        Back to top
+      </a>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-logos">
+      <img src="images/sekolah.png" alt="Logo sekolah">
+      <img src="images/kelas.png" alt="Logo kelas">
+    </div>
+
+    <p class="mini-label">CREATED BY SOMEONE</p>
+
+<div class="socials">
+
+  <!-- INSTAGRAM SEKOLAH -->
+  <a
+    href="https://www.instagram.com/smpnegeri1galang?avpt=eGZodWI3OHVqdXQw"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Instagram Kelas"
+    title="Instagram Kelas"
+  >
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <path fill="#E1306C" d="M7.8 2h8.4A5.8 5.8 0 0 1 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8A5.8 5.8 0 0 1 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2Zm0 2A3.8 3.8 0 0 0 4 7.8v8.4A3.8 3.8 0 0 0 7.8 20h8.4a3.8 3.8 0 0 0 3.8-3.8V7.8A3.8 3.8 0 0 0 16.2 4H7.8Zm4.2 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Zm5.25-3.25a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5Z"/>
+    </svg>
+  </a>
+
+  <!-- INSTAGRAM KELAS -->
+  <a
+    href="https://www.instagram.com/98welllz?evlk=OTdzNDQzd2tucnpy"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Instagram Sekolah"
+    title="Instagram Sekolah"
+  >
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <path fill="#E1306C" d="M7.8 2h8.4A5.8 5.8 0 0 1 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8A5.8 5.8 0 0 1 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2Zm0 2A3.8 3.8 0 0 0 4 7.8v8.4A3.8 3.8 0 0 0 7.8 20h8.4a3.8 3.8 0 0 0 3.8-3.8V7.8A3.8 3.8 0 0 0 16.2 4H7.8Zm4.2 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Zm5.25-3.25a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5Z"/>
+    </svg>
+  </a>
+
+</div>
+    
+
+   <span class="social-username">©official.nineeight</span>
+
+    <div class="footer-line"></div>
+
+    <small>© RILIS 2026 UPT SPF SMP NEGERI 1 GALANG · KELAS IX-8 ANGKATAN TAHUN 2023/2024</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
